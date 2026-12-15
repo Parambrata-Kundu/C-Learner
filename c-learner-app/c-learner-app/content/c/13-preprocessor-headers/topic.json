@@ -1,0 +1,19 @@
+{
+    "id":  "13-preprocessor-headers",
+    "title":  "Preprocessor and multi-file programs",
+    "stage":  2,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Preprocessor and multi-file programs"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

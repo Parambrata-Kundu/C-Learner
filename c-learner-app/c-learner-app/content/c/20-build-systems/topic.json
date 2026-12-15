@@ -1,0 +1,19 @@
+{
+    "id":  "20-build-systems",
+    "title":  "Makefiles and build systems",
+    "stage":  4,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Makefiles and build systems"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

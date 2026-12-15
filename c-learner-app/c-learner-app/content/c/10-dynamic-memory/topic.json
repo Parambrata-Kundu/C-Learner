@@ -1,0 +1,19 @@
+{
+    "id":  "10-dynamic-memory",
+    "title":  "Dynamic memory",
+    "stage":  2,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Dynamic memory"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

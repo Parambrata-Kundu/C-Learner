@@ -1,0 +1,19 @@
+{
+    "id":  "09-pointers-advanced",
+    "title":  "Pointers: advanced and function pointers",
+    "stage":  2,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Pointers: advanced and function pointers"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

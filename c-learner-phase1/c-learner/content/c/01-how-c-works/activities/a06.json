@@ -1,0 +1,23 @@
+{
+  "id": "a06",
+  "type": "fix_bug",
+  "title": "Missing header",
+  "required": false,
+  "difficulty": "medium",
+  "points": 15,
+  "prompt": "This code warns about printf. Fix it so it prints OK.",
+  "starter_code": "int main(void) {\n    printf(\"OK\\n\");\n    return 0;\n}",
+  "tests": [
+    {
+      "input": "",
+      "expected_output": "OK\n",
+      "hidden": false
+    }
+  ],
+  "reference_solution": "#include <stdio.h>\nint main(void) {\n    printf(\"OK\\n\");\n    return 0;\n}",
+  "hints": [
+    "printf lives in a standard header.",
+    "Headers are added at the top with #include.",
+    "Add #include <stdio.h> as the first line."
+  ]
+}

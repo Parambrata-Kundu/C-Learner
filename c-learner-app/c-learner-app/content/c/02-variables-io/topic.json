@@ -1,0 +1,19 @@
+{
+    "id":  "02-variables-io",
+    "title":  "Variables, data types, I/O",
+    "stage":  1,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Variables, data types, I/O"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

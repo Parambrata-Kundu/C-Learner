@@ -1,0 +1,23 @@
+{
+  "id": "a04",
+  "type": "code",
+  "title": "Print a greeting",
+  "required": true,
+  "difficulty": "easy",
+  "points": 15,
+  "prompt": "Write a program that prints exactly: Hello, C!",
+  "starter_code": "#include <stdio.h>\nint main(void) {\n    // your code here\n    return 0;\n}",
+  "tests": [
+    {
+      "input": "",
+      "expected_output": "Hello, C!\n",
+      "hidden": false
+    }
+  ],
+  "reference_solution": "#include <stdio.h>\nint main(void) {\n    printf(\"Hello, C!\\n\");\n    return 0;\n}",
+  "hints": [
+    "Use printf.",
+    "Text goes inside double quotes.",
+    "printf(\"Hello, C!\\n\");"
+  ]
+}

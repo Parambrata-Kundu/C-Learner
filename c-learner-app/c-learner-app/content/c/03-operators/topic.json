@@ -1,0 +1,19 @@
+{
+    "id":  "03-operators",
+    "title":  "Operators and expressions",
+    "stage":  1,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Operators and expressions"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

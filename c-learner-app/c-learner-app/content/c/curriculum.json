@@ -1,0 +1,198 @@
+{
+  "course": "c",
+  "title": "C Programming: zero to industry",
+  "topics": [
+    {
+      "id": "01-how-c-works",
+      "title": "How C works",
+      "stage": 1,
+      "stage_name": "Foundations",
+      "unlock_after": null,
+      "status": "ready"
+    },
+    {
+      "id": "02-variables-io",
+      "title": "Variables, data types, I/O",
+      "stage": 1,
+      "stage_name": "Foundations",
+      "unlock_after": "01-how-c-works",
+      "status": "planned"
+    },
+    {
+      "id": "03-operators",
+      "title": "Operators and expressions",
+      "stage": 1,
+      "stage_name": "Foundations",
+      "unlock_after": "02-variables-io",
+      "status": "planned"
+    },
+    {
+      "id": "04-conditionals",
+      "title": "Conditionals",
+      "stage": 1,
+      "stage_name": "Foundations",
+      "unlock_after": "03-operators",
+      "status": "planned"
+    },
+    {
+      "id": "05-loops",
+      "title": "Loops and patterns",
+      "stage": 1,
+      "stage_name": "Foundations",
+      "unlock_after": "04-conditionals",
+      "status": "planned"
+    },
+    {
+      "id": "06-functions",
+      "title": "Functions and recursion",
+      "stage": 1,
+      "stage_name": "Foundations",
+      "unlock_after": "05-loops",
+      "status": "planned"
+    },
+    {
+      "id": "07-arrays-strings",
+      "title": "Arrays and strings",
+      "stage": 1,
+      "stage_name": "Foundations",
+      "unlock_after": "06-functions",
+      "status": "planned"
+    },
+    {
+      "id": "08-pointers-basics",
+      "title": "Pointers: basics",
+      "stage": 2,
+      "stage_name": "Core C",
+      "unlock_after": "07-arrays-strings",
+      "status": "planned"
+    },
+    {
+      "id": "09-pointers-advanced",
+      "title": "Pointers: advanced and function pointers",
+      "stage": 2,
+      "stage_name": "Core C",
+      "unlock_after": "08-pointers-basics",
+      "status": "planned"
+    },
+    {
+      "id": "10-dynamic-memory",
+      "title": "Dynamic memory",
+      "stage": 2,
+      "stage_name": "Core C",
+      "unlock_after": "09-pointers-advanced",
+      "status": "planned"
+    },
+    {
+      "id": "11-structs-unions",
+      "title": "Structures, unions, enums",
+      "stage": 2,
+      "stage_name": "Core C",
+      "unlock_after": "10-dynamic-memory",
+      "status": "planned"
+    },
+    {
+      "id": "12-file-handling",
+      "title": "File handling",
+      "stage": 2,
+      "stage_name": "Core C",
+      "unlock_after": "11-structs-unions",
+      "status": "planned"
+    },
+    {
+      "id": "13-preprocessor-headers",
+      "title": "Preprocessor and multi-file programs",
+      "stage": 2,
+      "stage_name": "Core C",
+      "unlock_after": "12-file-handling",
+      "status": "planned"
+    },
+    {
+      "id": "14-bitwise",
+      "title": "Bitwise operations",
+      "stage": 2,
+      "stage_name": "Core C",
+      "unlock_after": "13-preprocessor-headers",
+      "status": "planned"
+    },
+    {
+      "id": "15-data-structures",
+      "title": "Data structures in C",
+      "stage": 3,
+      "stage_name": "Interview level",
+      "unlock_after": "14-bitwise",
+      "status": "planned"
+    },
+    {
+      "id": "16-sorting-searching",
+      "title": "Sorting and searching",
+      "stage": 3,
+      "stage_name": "Interview level",
+      "unlock_after": "15-data-structures",
+      "status": "planned"
+    },
+    {
+      "id": "17-interview-problems",
+      "title": "Interview problems and traps",
+      "stage": 3,
+      "stage_name": "Interview level",
+      "unlock_after": "16-sorting-searching",
+      "status": "planned"
+    },
+    {
+      "id": "18-ub-memory-layout",
+      "title": "Undefined behavior and memory layout",
+      "stage": 3,
+      "stage_name": "Interview level",
+      "unlock_after": "17-interview-problems",
+      "status": "planned"
+    },
+    {
+      "id": "19-debugging",
+      "title": "Debugging: GDB, Valgrind",
+      "stage": 4,
+      "stage_name": "Industry level",
+      "unlock_after": "18-ub-memory-layout",
+      "status": "planned"
+    },
+    {
+      "id": "20-build-systems",
+      "title": "Makefiles and build systems",
+      "stage": 4,
+      "stage_name": "Industry level",
+      "unlock_after": "19-debugging",
+      "status": "planned"
+    },
+    {
+      "id": "21-safe-c",
+      "title": "Safe C and vulnerabilities",
+      "stage": 4,
+      "stage_name": "Industry level",
+      "unlock_after": "20-build-systems",
+      "status": "planned"
+    },
+    {
+      "id": "22-systems",
+      "title": "Systems programming",
+      "stage": 4,
+      "stage_name": "Industry level",
+      "unlock_after": "21-safe-c",
+      "status": "planned"
+    },
+    {
+      "id": "23-testing",
+      "title": "Testing C code",
+      "stage": 4,
+      "stage_name": "Industry level",
+      "unlock_after": "22-systems",
+      "status": "planned"
+    },
+    {
+      "id": "24-capstone",
+      "title": "Capstone projects",
+      "stage": 4,
+      "stage_name": "Industry level",
+      "unlock_after": "23-testing",
+      "status": "planned"
+    }
+  ]
+}

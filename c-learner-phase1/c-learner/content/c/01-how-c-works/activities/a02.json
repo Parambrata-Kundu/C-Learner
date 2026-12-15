@@ -1,0 +1,23 @@
+{
+  "id": "a02",
+  "type": "predict_output",
+  "title": "Predict the output",
+  "required": true,
+  "difficulty": "easy",
+  "points": 10,
+  "prompt": "What does this program print?",
+  "code": "#include <stdio.h>\nint main(void) {\n    printf(\"Hi\\n\");\n    printf(\"C\");\n    return 0;\n}",
+  "options": [
+    "Hi C",
+    "Hi\\nC",
+    "Hi (new line) C",
+    "HiC"
+  ],
+  "answer": 2,
+  "explanation": "\\n moves to a new line, so Hi and C appear on separate lines.",
+  "hints": [
+    "Look at the \\n in the first printf.",
+    "\\n ends the line.",
+    "Hi on line one, C on line two."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "a01",
+  "type": "quiz",
+  "title": "Which step compiles?",
+  "required": true,
+  "difficulty": "easy",
+  "points": 10,
+  "prompt": "Which tool turns your .c source file into machine code?",
+  "options": [
+    "Editor",
+    "Compiler",
+    "Terminal",
+    "Keyboard"
+  ],
+  "answer": 1,
+  "explanation": "The compiler translates source code into an executable.",
+  "hints": [
+    "Think about what 'translate' means here.",
+    "It is the program that gcc or clang runs as.",
+    "The answer is the compiler."
+  ]
+}

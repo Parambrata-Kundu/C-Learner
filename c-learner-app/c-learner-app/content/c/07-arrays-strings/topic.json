@@ -1,0 +1,19 @@
+{
+    "id":  "07-arrays-strings",
+    "title":  "Arrays and strings",
+    "stage":  1,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Arrays and strings"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

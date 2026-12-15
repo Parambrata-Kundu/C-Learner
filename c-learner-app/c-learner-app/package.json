@@ -1,0 +1,15 @@
+{
+  "name": "c-learner-app",
+  "version": "0.2.0",
+  "description": "Learn C by doing: lessons, auto-graded code activities, topic gating",
+  "main": "server.js",
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('node_modules',{recursive:true,force:true})\"",
+    "build": "npm run validate",
+    "start": "node server.js",
+    "dev": "node server.js",
+    "validate": "python validate.py"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}

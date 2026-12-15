@@ -1,0 +1,19 @@
+{
+    "id":  "14-bitwise",
+    "title":  "Bitwise operations",
+    "stage":  2,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Bitwise operations"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

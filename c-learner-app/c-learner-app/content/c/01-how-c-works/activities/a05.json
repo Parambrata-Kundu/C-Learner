@@ -1,0 +1,23 @@
+{
+  "id": "a05",
+  "type": "code",
+  "title": "Three lines",
+  "required": true,
+  "difficulty": "easy",
+  "points": 15,
+  "prompt": "Print three lines: C, is, fun (each on its own line).",
+  "starter_code": "#include <stdio.h>\nint main(void) {\n    return 0;\n}",
+  "tests": [
+    {
+      "input": "",
+      "expected_output": "C\nis\nfun\n",
+      "hidden": false
+    }
+  ],
+  "reference_solution": "#include <stdio.h>\nint main(void) {\n    printf(\"C\\nis\\nfun\\n\");\n    return 0;\n}",
+  "hints": [
+    "You can use several printf calls.",
+    "End each line with \\n.",
+    "printf(\"C\\n\"); printf(\"is\\n\"); printf(\"fun\\n\");"
+  ]
+}

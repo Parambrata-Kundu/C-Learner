@@ -1,0 +1,19 @@
+{
+    "id":  "17-interview-problems",
+    "title":  "Interview problems and traps",
+    "stage":  3,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Interview problems and traps"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "a07",
+  "type": "mini_program",
+  "title": "Name card",
+  "required": true,
+  "difficulty": "medium",
+  "points": 25,
+  "prompt": "Print a 3-line card exactly as below (no input needed):\n+---------+\n| C Rocks |\n+---------+",
+  "starter_code": "#include <stdio.h>\nint main(void) {\n    return 0;\n}",
+  "tests": [
+    {
+      "input": "",
+      "expected_output": "+---------+\n| C Rocks |\n+---------+\n",
+      "hidden": false
+    },
+    {
+      "input": "",
+      "expected_output": "+---------+\n| C Rocks |\n+---------+\n",
+      "hidden": true
+    }
+  ],
+  "reference_solution": "#include <stdio.h>\nint main(void) {\n    printf(\"+---------+\\n\");\n    printf(\"| C Rocks |\\n\");\n    printf(\"+---------+\\n\");\n    return 0;\n}",
+  "hints": [
+    "Use three printf calls.",
+    "Copy the characters exactly, including spaces.",
+    "Each line ends with \\n."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "01-how-c-works",
+  "title": "How C works",
+  "stage": 1,
+  "prerequisites": [],
+  "estimated_minutes": 45,
+  "learning_objectives": [
+    "Explain what a compiler does",
+    "Write, compile and run a minimal C program",
+    "Describe the role of #include, main and printf"
+  ],
+  "pass_rule": {
+    "min_score_percent": 80,
+    "all_required_must_pass": true
+  },
+  "activities": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "a05",
+    "a06",
+    "a07"
+  ]
+}

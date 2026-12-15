@@ -1,0 +1,19 @@
+{
+    "id":  "15-data-structures",
+    "title":  "Data structures in C",
+    "stage":  3,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Data structures in C"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

@@ -1,0 +1,19 @@
+{
+    "id":  "11-structs-unions",
+    "title":  "Structures, unions, enums",
+    "stage":  2,
+    "prerequisites":  [
+
+                      ],
+    "estimated_minutes":  45,
+    "learning_objectives":  [
+                                "Learn the core concepts of Structures, unions, enums"
+                            ],
+    "pass_rule":  {
+                      "min_score_percent":  80,
+                      "all_required_must_pass":  true
+                  },
+    "activities":  [
+
+                   ]
+}

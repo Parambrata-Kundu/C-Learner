@@ -1,0 +1,23 @@
+{
+  "id": "a03",
+  "type": "fix_bug",
+  "title": "Fix the compile error",
+  "required": true,
+  "difficulty": "easy",
+  "points": 10,
+  "prompt": "This program does not compile. Fix it so it prints Hello.",
+  "starter_code": "#include <stdio.h>\nint main(void) {\n    printf(\"Hello\\n\")\n    return 0;\n}",
+  "tests": [
+    {
+      "input": "",
+      "expected_output": "Hello\n",
+      "hidden": false
+    }
+  ],
+  "reference_solution": "#include <stdio.h>\nint main(void) {\n    printf(\"Hello\\n\");\n    return 0;\n}",
+  "hints": [
+    "Read the compiler error message.",
+    "Check the end of the printf line.",
+    "Add a semicolon after the printf statement."
+  ]
+}
